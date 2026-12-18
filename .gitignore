@@ -1,0 +1,19 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# binaries
+/tulip
+# Windows builds (Tulip.exe vs tulip.exe: case only matched on Windows)
+*.exe
+
+# local state: journal DBs, run data
+/data/
+*.db
+*.db-wal
+*.db-shm
+
+# secrets never live here anyway (.env is for local dev only)
+.env
+
+# editors / OS
+.idea/
+.vscode/
+Thumbs.db
